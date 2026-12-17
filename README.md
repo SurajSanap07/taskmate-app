@@ -177,13 +177,24 @@ Passwords are hashed using bcrypt before being stored in MongoDB.
 
 ## Screenshots
 
-_Add screenshots of the following screens here:_
 
-- Login Screen
-- Registration Screen
-- Dashboard
-- Add/Edit Task
-- Profile Screen
+## Application Screenshots
+
+### 1. Login Screen
+![Login Screen](screenshots/login.png)
+
+### 2. Registration Screen
+![Registration Screen](screenshots/register.png)
+
+### 3. Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 4. Add / Edit Task
+![Add Task](screenshots/add_task.png)
+
+### 5. Profile Screen
+![Profile](screenshots/profile.png)
+
 
 ## Developer
 
