@@ -196,14 +196,14 @@ Passwords are hashed using bcrypt before being stored in MongoDB.
 ![Profile](screenshots/profile.png)
 
 
-## Developer
 
-**Suraj Dilip Sanap**
+**Developer:** Suraj Dilip Sanap
 
 MCA Student  
 Sterling Institute of Management Studies, Nerul, Navi Mumbai.
 
-GitHub: https://github.com/SurajSanap07
+- GitHub: [SurajSanap07](https://github.com/SurajSanap07)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/suraj-sanap-3a9581329/)
 
 ---
 
